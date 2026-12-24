@@ -1,0 +1,27 @@
+# 비밀 정보 (절대 올리지 않음)
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+*credentials*
+
+# 개인 문서와 업무 자료
+docs/
+클로드분류/
+
+# 백업 파일
+*.bak
+
+# Claude Code 개인 설정
+.claude/settings.local.json
+
+# 시스템 임시 파일
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+*.tmp

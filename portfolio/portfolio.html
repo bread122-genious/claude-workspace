@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>김수민 | Marketing Specialist</title>
+<meta name="description" content="데이터로 증명하는 마케터 김수민의 포트폴리오">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Sans+KR:wght@400;500;600&family=Nanum+Myeongjo:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0b0b; --panel: #131616; --line: #262c2b;
+    --text: #f0f3f2; --soft: #a3aeab; --teal: #14b8a0; --teal-ink: #04231e;
+    --serif: "Cormorant Garamond", "Nanum Myeongjo", "Batang", serif;
+    --name: "Nanum Myeongjo", "Batang", serif;
+    --sans: "IBM Plex Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+    --space: clamp(5rem, 11vw, 9rem);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; color-scheme: dark; }
+  body { background: var(--bg); color: var(--text); font: 400 1rem/1.8 var(--sans); word-break: keep-all; overflow-wrap: anywhere; }
+  a { color: inherit; text-decoration: none; }
+  a:focus-visible { outline: 2px solid var(--teal); outline-offset: 4px; }
+  ul { list-style: none; }
+  .wrap { width: min(100% - 3rem, 76rem); margin-inline: auto; }
+
+  /* 상단 메뉴 */
+  .bar { position: sticky; top: 0; z-index: 5; background: rgb(10 11 11 / .88); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+  .bar .wrap { display: flex; justify-content: space-between; align-items: center; min-height: 4rem; }
+  .logo { font: 700 1.125rem var(--name); }
+  nav { display: flex; gap: clamp(1rem, 3vw, 2.25rem); font-size: .9375rem; color: var(--soft); }
+  nav a { padding-block: .625rem; transition: color .2s; }
+  nav a:hover { color: var(--teal); }
+
+  /* 첫 화면 */
+  .hero { position: relative; overflow: hidden; }
+  .hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(40rem 30rem at 92% 0%, rgb(20 184 160 / .16), transparent 70%); pointer-events: none; }
+  .hero .wrap { position: relative; display: grid; grid-template-columns: 1fr 1.05fr; gap: 4rem; align-items: center; min-height: calc(100svh - 4rem); padding-block: 4rem; }
+  .title { display: flex; align-items: center; gap: 1rem; color: var(--teal); font-size: .9375rem; font-weight: 500; }
+  .title::before { content: ""; width: 2.75rem; height: 1px; background: currentColor; }
+  h1 { margin-top: 1.25rem; font: 400 clamp(4rem, 9vw, 7rem)/1.15 var(--name); letter-spacing: -.03em; }
+  .en { font: italic 500 clamp(1.5rem, 2.5vw, 2rem)/1.4 var(--serif); color: var(--soft); }
+  .pitch { margin-top: 1.75rem; max-width: 30rem; font-size: 1.0625rem; color: var(--soft); }
+  .pitch strong { color: var(--text); font-weight: 600; }
+  .actions { display: flex; flex-wrap: wrap; gap: .875rem; margin-top: 2.5rem; }
+  .btn { padding: .8125rem 1.75rem; border: 1px solid var(--line); border-radius: 3px; font-weight: 500; transition: background .2s, border-color .2s; }
+  .btn:hover { border-color: var(--teal); }
+  .btn.main { background: var(--teal); border-color: var(--teal); color: var(--teal-ink); font-weight: 600; }
+  .btn.main:hover { background: #2dd0b8; }
+
+  /* 성과 카드 */
+  .kpi { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); }
+  .kpi li { background: var(--panel); padding: clamp(1.25rem, 2.6vw, 2.25rem); }
+  .num { display: block; font: 600 clamp(2.5rem, 4.6vw, 3.75rem)/1.1 var(--serif); font-variant-numeric: lining-nums tabular-nums; color: var(--teal); white-space: nowrap; }
+  .num small { font: 400 .5em var(--name); margin-left: .1em; }
+  .kpi b { display: block; margin-top: .75rem; font-weight: 600; }
+  .kpi span:last-child { font-size: .875rem; color: var(--soft); }
+
+  /* 공통 구역 */
+  section { padding-top: var(--space); }
+  h2 { font: 400 clamp(2rem, 4.5vw, 3rem)/1.3 var(--name); letter-spacing: -.03em; margin-bottom: clamp(2rem, 5vw, 3.5rem); }
+  h3 { font-size: 1.25rem; font-weight: 600; line-height: 1.5; }
+
+  /* 경력 */
+  .job { display: grid; grid-template-columns: 13rem 1fr 1.35fr; gap: .5rem 2.5rem; padding-block: 2.25rem; border-top: 1px solid var(--line); transition: border-color .3s; }
+  .job:last-child { border-bottom: 1px solid var(--line); }
+  .job:hover { border-top-color: var(--teal); }
+  .when { font: 500 1.25rem/1.5 var(--serif); font-variant-numeric: lining-nums; color: var(--teal); }
+  .where p { color: var(--soft); }
+  .did li { position: relative; padding-left: 1.25rem; color: var(--soft); }
+  .did li + li { margin-top: .375rem; }
+  .did li::before { content: ""; position: absolute; left: 0; top: .85em; width: .5rem; height: 1px; background: var(--teal); }
+  .did strong { color: var(--text); font-weight: 600; }
+
+  /* 프로젝트 */
+  .projects { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 1.25rem; }
+  .project { display: flex; flex-direction: column; background: var(--panel); border: 1px solid var(--line); padding: 2rem; transition: border-color .3s; }
+  .project:hover { border-color: var(--teal); }
+  .project .num { font-size: clamp(2.25rem, 3.6vw, 3rem); }
+  .project .what { margin-bottom: 1.75rem; font-size: .9375rem; color: var(--soft); }
+  .project p:not(.what) { margin-top: .625rem; color: var(--soft); }
+  .project .tools { margin-top: auto !important; padding-top: 1.5rem; font-size: .875rem; }
+
+  /* 스킬 */
+  .skills { display: grid; grid-template-columns: 1fr 1fr; column-gap: 4rem; }
+  .skills div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding-block: 1.125rem; border-top: 1px solid var(--line); }
+  .skills dt { font-weight: 600; }
+  .skills dd { color: var(--soft); }
+
+  /* 연락처 */
+  .contact { margin-top: var(--space); padding-block: clamp(4rem, 8vw, 6.5rem); background: var(--panel); border-top: 1px solid var(--line); }
+  .contact h2 { margin-bottom: 1.5rem; }
+  .mail { display: inline-block; font: 500 clamp(1.625rem, 5vw, 3.25rem)/1.3 var(--serif); color: var(--teal); border-bottom: 1px solid currentColor; }
+  .contact ul { display: flex; flex-wrap: wrap; gap: 1rem 3.5rem; margin-top: 2.5rem; }
+  .contact li span { display: block; font-size: .875rem; color: var(--soft); }
+  .contact li a:hover { color: var(--teal); }
+
+  /* 스크롤하면 나타나는 효과 (스크립트가 켜졌을 때만) */
+  .js .show { opacity: 0; transform: translateY(1.25rem); transition: opacity .7s ease, transform .7s ease, border-color .3s; }
+  .js .show.on { opacity: 1; transform: none; }
+
+  @media (max-width: 64rem) {
+    .hero .wrap { grid-template-columns: 1fr; gap: 3.5rem; min-height: 0; }
+    .job { grid-template-columns: 11rem 1fr; }
+    .did { grid-column: 2; margin-top: .75rem; }
+    .projects, .skills { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 40rem) {
+    .logo { display: none; }
+    .bar .wrap { justify-content: center; }
+    .job { grid-template-columns: 1fr; }
+    .did { grid-column: 1; }
+    .kpi li { padding: 1.25rem 1rem; }
+    .skills div { grid-template-columns: 1fr; gap: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .js .show { opacity: 1; transform: none; transition: none; }
+  }
+</style>
+</head>
+<body>
+<div class="bar"><div class="wrap">
+  <a class="logo" href="#top">김수민</a>
+  <nav aria-label="페이지 메뉴">
+    <a href="#career">경력</a><a href="#projects">프로젝트</a><a href="#skills">스킬</a><a href="#contact">연락처</a>
+  </nav>
+</div></div>
+
+<main id="top">
+  <div class="hero"><div class="wrap">
+    <div>
+      <p class="title">Marketing Specialist, Seoul</p>
+      <h1>김수민</h1>
+      <p class="en" lang="en">Kim Soomin</p>
+      <p class="pitch"><strong>데이터로 증명하는 마케터.</strong> B2B SaaS와 뷰티 브랜드에서 퍼포먼스 광고부터 콘텐츠까지, 숫자로 확인되는 성장을 만들어 왔습니다.</p>
+      <div class="actions">
+        <a class="btn main" href="#contact">연락하기</a>
+        <a class="btn" href="#career">경력 보기</a>
+      </div>
+    </div>
+    <ul class="kpi">
+      <li><span class="num"><span data-to="38">38</span>%<small>↓</small></span><b>CPL 절감</b><span>6개월간 광고 최적화</span></li>
+      <li><span class="num"><span data-to="2.3">2.3</span><small>배</small></span><b>오가닉 트래픽 증가</b><span>SEO 전략 수립 결과</span></li>
+      <li><span class="num"><span data-to="8000">8,000</span><small>명</small></span><b>뉴스레터 구독자</b><span>콘텐츠 마케팅으로 확보</span></li>
+      <li><span class="num"><span data-to="12">12</span><small>만 명</small></span><b>인스타그램 팔로워</b><span>3년간 2.5만 명에서 성장</span></li>
+    </ul>
+  </div></div>
+
+  <section id="career" class="wrap">
+    <h2>경력</h2>
+    <article class="job show">
+      <p class="when">2022.03 – 현재</p>
+      <div class="where"><h3>주식회사 테크노바</h3><p>마케팅 매니저</p><p>B2B SaaS 스타트업</p></div>
+      <ul class="did">
+        <li>Google·Meta·Naver 광고 <strong>월 5천만 원</strong> 규모 운영</li>
+        <li>유료 전환율 <strong>2.1% → 3.4%</strong> 개선</li>
+        <li>핵심 키워드 <strong>27개</strong>를 검색 10위권에 진입</li>
+        <li>HubSpot 마케팅 자동화 <strong>12종</strong> 구축</li>
+      </ul>
+    </article>
+    <article class="job show">
+      <p class="when">2019.03 – 2022.02</p>
+      <div class="where"><h3>주식회사 리브랜드</h3><p>마케팅 어시스턴트</p><p>DTC 뷰티 브랜드</p></div>
+      <ul class="did">
+        <li>인스타그램 팔로워 <strong>2.5만 → 12만 명</strong></li>
+        <li>인플루언서 캠페인 14건, 평균 <strong>ROAS 4.2배</strong></li>
+        <li>신제품 런칭 캠페인 <strong>6건</strong> 기획·집행</li>
+      </ul>
+    </article>
+    <article class="job show">
+      <p class="when">2015.03 – 2019.02</p>
+      <div class="where"><h3>한양대학교</h3><p>경영학과 학사</p></div>
+      <ul class="did">
+        <li>마케팅 조사, 소비자 행동론, 디지털 마케팅, 브랜드 관리 수강</li>
+        <li>마케팅 동아리 ABLE 38기 <strong>부회장</strong></li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="projects" class="wrap">
+    <h2>주요 프로젝트</h2>
+    <div class="projects">
+      <article class="project show">
+        <span class="num"><span data-to="3">3</span><small>배</small></span><p class="what">주간 콘텐츠 산출량</p>
+        <h3>AI로 콘텐츠 생산성 개선</h3>
+        <p>블로그 초안을 자동으로 만드는 과정을 설계하고 사내 세미나에서 발표했습니다.</p>
+        <p class="tools">2024 / Python, OpenAI API, Notion API</p>
+      </article>
+      <article class="project show">
+        <span class="num">8 → 2.5<small>시간</small></span><p class="what">주당 리포팅 시간</p>
+        <h3>캠페인 관리 자동화</h3>
+        <p>캠페인의 시작부터 보고까지 손으로 하던 일을 자동화했습니다.</p>
+        <p class="tools">2023 / Notion, Airtable, Zapier</p>
+      </article>
+      <article class="project show">
+        <span class="num"><span data-to="1.7">1.7</span><small>배</small></span><p class="what">ROAS 상승</p>
+        <h3>채널별 기여도 분석</h3>
+        <p>유료 채널의 기여도를 다시 분석해 예산을 재분배했습니다.</p>
+        <p class="tools">2023 / GA4, Amplitude, BigQuery</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills" class="wrap">
+    <h2>스킬과 자격</h2>
+    <dl class="skills show">
+      <div><dt>퍼포먼스 마케팅</dt><dd>Google Ads, Meta Ads, Naver Search, Kakao Moment</dd></div>
+      <div><dt>데이터 분석</dt><dd>GA4, Amplitude, Hotjar, Looker Studio, Tableau</dd></div>
+      <div><dt>자동화</dt><dd>HubSpot, Mailchimp, Zapier</dd></div>
+      <div><dt>콘텐츠·SEO</dt><dd>카피라이팅, SEO 최적화, Ahrefs, Notion, Figma</dd></div>
+      <div><dt>기술·언어</dt><dd>Excel 고급, SQL 기초, Python, 영어 (TOEIC 925)</dd></div>
+      <div><dt>자격</dt><dd>Google Ads (2024), GAIQ (2023), HubSpot Inbound (2023)</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer id="contact" class="contact"><div class="wrap">
+  <h2>함께 성장을 만들어요</h2>
+  <a class="mail" href="mailto:soomin.kim@example.com">soomin.kim@example.com</a>
+  <ul>
+    <li><span>전화</span><a href="tel:010-1234-5678">010-1234-5678</a></li>
+    <li><span>LinkedIn</span>linkedin.com/in/soomin-kim</li>
+    <li><span>위치</span>서울특별시 마포구</li>
+  </ul>
+</div></footer>
+
+<script>
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('js');
+    const count = el => {
+      const to = +el.dataset.to, digits = (el.dataset.to.split('.')[1] || '').length, start = performance.now();
+      const step = now => {
+        const p = Math.min(Math.max((now - start) / 1400, 0), 1), v = to * (1 - (1 - p) ** 3);
+        el.textContent = v.toLocaleString('ko-KR', { minimumFractionDigits: digits, maximumFractionDigits: digits });
+        if (p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    };
+    const io = new IntersectionObserver(items => items.forEach(i => {
+      if (!i.isIntersecting) return;
+      io.unobserve(i.target);
+      if (i.target.dataset.to) count(i.target); else i.target.classList.add('on');
+    }), { threshold: .15 });
+    document.querySelectorAll('.show, [data-to]').forEach(el => io.observe(el));
+  }
+</script>
+</body>
+</html>
