@@ -130,3 +130,8 @@
 1. `portfolio-html-theme` 브랜치에서 `portfolio/portfolio.html` 에 라이트모드(기본)와 전환 버튼 추가 (앞서 `index.html` 에만 적용했던 것을 바로잡음)
 2. 점검: 버튼 전환과 저장, PC·휴대폰(320px) 화면을 두 모드 모두 확인
 3. `README.md` 변경 이력과 파일 설명 갱신
+
+## 2026-12-24: Vercel 배포 준비
+
+1. `portfolio/vercel.json` 추가 (첫 화면을 `portfolio.html` 로 연결). Vercel의 Root Directory 는 `portfolio` 로 지정해야 함
+2. 배포는 사용자가 직접 진행. 실제 Vercel 동작은 배포 후 확인 필요
