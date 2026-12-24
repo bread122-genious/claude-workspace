@@ -59,13 +59,13 @@
 
 ## 2026-12-24: GitHub 비공개 저장소에 올리기
 
-**상태:** 확인 대기 (OK 후 진행)
+**상태:** 완료
 
 - [x] 0. 민감한 파일 점검 (읽기만)
-- [ ] 1. `.gitignore` 만들기
+- [x] 1. `.gitignore` 만들기
   - 제외: `.env`, 키 파일, `*.bak`, `docs/`, `클로드분류/`
-- [ ] 2. `README.md` 폴더 구조 정리 (원본은 `README.md.bak` 으로 백업, 올라가지 않는 항목 표시)
-- [ ] 3. Git 저장소 만들기, 올라갈 파일 목록에 민감한 파일이 없는지 확인
-- [ ] 4. 첫 커밋 `Initial setup` (작성자 이메일은 GitHub 비공개용 주소 사용)
-- [ ] 5. private 저장소 `claude-workspace` 를 만들어 올리기
-- [ ] 6. GitHub에서 비공개 여부와 파일 목록 확인, `tasks/progress.md` 에 기록
+- [x] 2. `README.md` 폴더 구조 정리 (원본은 `README.md.bak` 으로 백업, 올라가지 않는 항목 표시)
+- [x] 3. Git 저장소 만들기, 올라갈 파일 목록에 민감한 파일이 없는지 확인
+- [x] 4. 첫 커밋 `Initial setup` (작성자 이메일은 GitHub 비공개용 주소 사용)
+- [x] 5. private 저장소 `claude-workspace` 를 만들어 올리기
+- [x] 6. GitHub에서 비공개 여부와 파일 목록 확인, `tasks/progress.md` 에 기록

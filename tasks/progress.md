@@ -97,3 +97,10 @@
 
 1. GitHub CLI(`gh` 2.108.0) 설치 확인, 사용자가 직접 로그인 완료
 2. 아직 올린 파일 없음. 올리기 전에 `.env`, 이력서 등 제외 파일 정리 필요
+
+## 2026-12-24: GitHub 비공개 저장소에 올리기
+
+1. `.gitignore` 작성 (`.env`, 키 파일, `docs/`, `클로드분류/`, `*.bak` 제외)
+2. `README.md` 폴더 구조 정리 (백업: `README.md.bak`)
+3. private 저장소 `bread122-genious/claude-workspace` 에 첫 커밋 `Initial setup` 으로 파일 13개 올림
+4. 점검: 비공개 상태, 파일 목록, `.env` 값이 포함되지 않았음을 확인
