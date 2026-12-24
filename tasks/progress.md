@@ -124,3 +124,9 @@
 ## 2026-12-24: README 변경 이력 추가
 
 1. `README.md` 에 지금까지의 변경 이력과 커밋 목록 추가, `portfolio/index.html` 설명을 현재 상태로 수정
+
+## 2026-12-24: portfolio.html 라이트모드
+
+1. `portfolio-html-theme` 브랜치에서 `portfolio/portfolio.html` 에 라이트모드(기본)와 전환 버튼 추가 (앞서 `index.html` 에만 적용했던 것을 바로잡음)
+2. 점검: 버튼 전환과 저장, PC·휴대폰(320px) 화면을 두 모드 모두 확인
+3. `README.md` 변경 이력과 파일 설명 갱신
