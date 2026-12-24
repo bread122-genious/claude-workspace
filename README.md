@@ -27,9 +27,11 @@ claude-workplace/
 ├── 🗄️ supabase/               방명록 데이터베이스
 │   └── messages.sql           방명록 테이블 만들기 (SQL Editor에서 한 번 실행)
 │
-└── 🎨 portfolio/              포트폴리오 웹페이지
-    ├── portfolio.html         resume.pdf 기준 디자인 (라이트/다크 전환 버튼, 방명록)
-    ├── build.mjs              방명록 연결 정보 파일(config.js)을 만듦
+├── 🎨 portfolio/              포트폴리오 웹페이지 (⚠️ 이 폴더의 파일은 푸시하면 인터넷에 공개됨)
+│   ├── portfolio.html         resume.pdf 기준 디자인 (라이트/다크 전환 버튼, 방명록)
+│   └── build.mjs              방명록 연결 정보 파일(config.js)을 만듦
+│
+└── 🔐 portfolio-private/      사이트에 올리지 않는 페이지
     └── index.html             밝은 디자인 (라이트/다크 전환 버튼)
 ```
 
@@ -79,6 +81,7 @@ claude-workplace/
 | 작업 | 바뀐 내용 |
 |---|---|
 | 포트폴리오 방명록 | `portfolio.html` 맨 아래에 방명록 추가, `messages.sql`과 `build.mjs` 작성, Vercel 빌드 명령 추가 |
+| `index.html` 비공개 | 이름과 연락처가 있는 `index.html`을 `portfolio-private/`로 옮겨 사이트에서 제외 |
 
 ### 2026-12-24
 
