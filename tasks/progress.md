@@ -139,3 +139,8 @@
 ## 2026-12-24: Vercel 첫 화면 설정
 
 1. 저장소 맨 위에 `vercel.json` 추가 (첫 주소 `/` → `portfolio.html`, 사이트에는 `portfolio` 폴더만 올라가도록 설정)
+
+## 2026-12-24: 포트폴리오 다크모드 배경을 남색으로 변경
+
+1. `portfolio-navy` 브랜치에서 `portfolio/portfolio.html` 다크모드 배경을 검정 → 남색으로 변경 (카드, 구분선, 상단 메뉴 색도 맞춤)
+2. 점검: PC·휴대폰(320px) 화면 확인
