@@ -135,3 +135,7 @@
 
 1. `portfolio/vercel.json` 추가 (첫 화면을 `portfolio.html` 로 연결). Vercel의 Root Directory 는 `portfolio` 로 지정해야 함
 2. 배포는 사용자가 직접 진행. 실제 Vercel 동작은 배포 후 확인 필요
+
+## 2026-12-24: Vercel 첫 화면 설정
+
+1. 저장소 맨 위에 `vercel.json` 추가 (첫 주소 `/` → `portfolio.html`, 사이트에는 `portfolio` 폴더만 올라가도록 설정)
