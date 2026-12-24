@@ -110,3 +110,17 @@
 
 1. `portfolio-dark-mode` 브랜치에서 `portfolio/index.html` 색상을 다크모드로 변경 (인쇄할 때는 밝은 색 유지)
 2. PC·좁은 화면·인쇄 화면을 확인한 뒤 `main` 에 합치고 GitHub에 올림
+
+## 2026-12-24: 폴더 이름 변경
+
+1. 폴더 이름을 `claude-workpalce` (오타) → `claude-workplace` 로 변경 (사용자가 직접)
+2. `CLAUDE.md`, `README.md`, `tasks/todo.md` 의 폴더 이름을 맞춤. GitHub 저장소 이름은 `claude-workspace` 그대로
+
+## 2026-12-24: 포트폴리오 라이트/다크 전환 버튼
+
+1. `portfolio-theme-toggle` 브랜치에서 `portfolio/index.html` 기본을 라이트모드로 되돌리고 전환 버튼 추가 (고른 모드는 브라우저에 저장)
+2. 점검: 버튼 전환과 저장, PC·휴대폰(320px) 화면, 다크모드에서 인쇄할 때 흰 바탕인지 확인
+
+## 2026-12-24: README 변경 이력 추가
+
+1. `README.md` 에 지금까지의 변경 이력과 커밋 목록 추가, `portfolio/index.html` 설명을 현재 상태로 수정
