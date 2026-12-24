@@ -7,15 +7,15 @@
 <meta name="description" content="회계·세무 담당 김선혁의 포트폴리오">
 <style>
   :root {
-    --paper: #f7f9fa;
-    --ink: #16232e;
-    --muted: #55646f;
-    --line: #cbd5db;
-    --accent: #b3261e;   /* 장부의 붉은 잉크: 강조색을 바꾸려면 여기만 고치세요 */
+    --paper: #10171d;
+    --ink: #e8edf0;
+    --muted: #a2b0ba;
+    --line: #2f3c46;
+    --accent: #ff8a7e;   /* 장부의 붉은 잉크: 강조색을 바꾸려면 여기만 고치세요 */
     --gap: clamp(3.5rem, 9vw, 7rem);
   }
   * { box-sizing: border-box; margin: 0; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; color-scheme: dark; }
   body {
     background: var(--paper);
     color: var(--ink);
@@ -66,7 +66,7 @@
     .ledger > li { grid-template-columns: 1fr; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  @media print { nav { display: none; } body { background: #fff; } header { padding-block: 1rem 2rem; } section { padding-bottom: 2rem; } }
+  @media print { :root { --paper: #fff; --ink: #16232e; --muted: #55646f; --line: #cbd5db; --accent: #b3261e; color-scheme: light; } nav { display: none; } header { padding-block: 1rem 2rem; } section { padding-bottom: 2rem; } }
 </style>
 </head>
 <body>

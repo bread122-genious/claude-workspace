@@ -104,3 +104,9 @@
 2. `README.md` 폴더 구조 정리 (백업: `README.md.bak`)
 3. private 저장소 `bread122-genious/claude-workspace` 에 첫 커밋 `Initial setup` 으로 파일 13개 올림
 4. 점검: 비공개 상태, 파일 목록, `.env` 값이 포함되지 않았음을 확인
+
+
+## 2026-12-24: 포트폴리오 다크모드
+
+1. `portfolio-dark-mode` 브랜치에서 `portfolio/index.html` 색상을 다크모드로 변경 (인쇄할 때는 밝은 색 유지)
+2. PC·좁은 화면·인쇄 화면을 확인한 뒤 `main` 에 합치고 GitHub에 올림
