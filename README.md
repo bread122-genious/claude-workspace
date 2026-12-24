@@ -24,8 +24,12 @@ claude-workplace/
 │   ├── setup-schedule.ps1     매일 9시 자동 실행 등록·해제
 │   └── weather.txt            받아온 날씨 기록
 │
+├── 🗄️ supabase/               방명록 데이터베이스
+│   └── messages.sql           방명록 테이블 만들기 (SQL Editor에서 한 번 실행)
+│
 └── 🎨 portfolio/              포트폴리오 웹페이지
-    ├── portfolio.html         resume.pdf 기준 디자인 (라이트/다크 전환 버튼)
+    ├── portfolio.html         resume.pdf 기준 디자인 (라이트/다크 전환 버튼, 방명록)
+    ├── build.mjs              방명록 연결 정보 파일(config.js)을 만듦
     └── index.html             밝은 디자인 (라이트/다크 전환 버튼)
 ```
 
@@ -38,6 +42,8 @@ claude-workplace/
 | 항목 | 내용 |
 |---|---|
 | `.env` | 비밀 정보 (텔레그램 봇 토큰) |
+| `.env.local` | 방명록 연결 정보 (Supabase 주소, 공개용 키) |
+| `portfolio/config.js` | `build.mjs` 가 자동으로 만드는 파일 |
 | `docs/` | 이력서, 매출 파일 등 문서 |
 | `클로드분류/` | 종류별로 나눈 개인 파일 (images, docs, misc) |
 | `*.bak` | 백업 파일 |
@@ -67,6 +73,12 @@ claude-workplace/
 ## 🕘 변경 이력
 
 자세한 내용은 [tasks/progress.md](tasks/progress.md)에 있습니다.
+
+### 2026-12-25
+
+| 작업 | 바뀐 내용 |
+|---|---|
+| 포트폴리오 방명록 | `portfolio.html` 맨 아래에 방명록 추가, `messages.sql`과 `build.mjs` 작성, Vercel 빌드 명령 추가 |
 
 ### 2026-12-24
 

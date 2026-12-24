@@ -69,3 +69,21 @@
 - [x] 4. 첫 커밋 `Initial setup` (작성자 이메일은 GitHub 비공개용 주소 사용)
 - [x] 5. private 저장소 `claude-workspace` 를 만들어 올리기
 - [x] 6. GitHub에서 비공개 여부와 파일 목록 확인, `tasks/progress.md` 에 기록
+
+---
+
+## 2026-12-25: 포트폴리오 방명록
+
+**상태:** 코드 완료, 실제 DB 확인 대기 (SQL 실행 후)
+
+방식: 순수 HTML은 `.env.local` 을 읽을 수 없으므로, 작은 빌드 스크립트가 환경변수를 읽어 `config.js` 를 만듦
+
+- [x] 0. 프로젝트 구조 확인 (순수 HTML, 빌드 도구 없음)
+- [x] 1. `supabase/messages.sql` 저장 (실행은 사용자가 SQL Editor에서 직접)
+- [x] 2. `.env.local` 만들기, `.gitignore` 에 `.env.local` 과 `portfolio/config.js` 추가
+- [x] 3. `portfolio/build.mjs` 만들기 (환경변수 → `portfolio/config.js`), `vercel.json` 2개에 빌드 명령 추가
+- [x] 4. `portfolio/portfolio.html` 백업 후 맨 아래에 방명록 폼과 목록 추가
+- [x] 5. 확인: 라이트/다크, PC·휴대폰(320px), 빈 값·글자 수 제한, HTML이 글자로만 보이는지, 등록·조회
+- [x] 6. `README.md`, `tasks/progress.md` 기록 (푸시는 요청이 있을 때만)
+- [ ] 7. 사용자가 SQL을 실행한 뒤 실제 DB에서 등록·조회 확인
+- [ ] 8. Vercel 환경변수 2개 등록 (사용자), 요청이 있으면 커밋과 푸시

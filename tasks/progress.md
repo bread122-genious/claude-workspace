@@ -144,3 +144,12 @@
 
 1. `portfolio-navy` 브랜치에서 `portfolio/portfolio.html` 다크모드 배경을 검정 → 남색으로 변경 (카드, 구분선, 상단 메뉴 색도 맞춤)
 2. 점검: PC·휴대폰(320px) 화면 확인
+
+## 2026-12-25: 포트폴리오 방명록
+
+1. `supabase/messages.sql` 작성 (누구나 읽기·등록만 가능, 수정·삭제 불가, 이름 30자·내용 500자). 실행은 사용자가 직접
+2. `.env.local` 과 `portfolio/build.mjs` 로 `config.js` 를 만드는 방식 추가, `vercel.json` 2개에 빌드 명령 추가
+3. `portfolio/portfolio.html` 맨 아래에 방명록 폼과 목록 추가
+4. 점검: 임시 Postgres와 브라우저로 권한, 글자 수, HTML 실행 차단, 등록·조회, PC·휴대폰(320px) 화면을 두 모드 모두 확인
+5. 남은 일: 실제 Supabase 글 등록 확인, Vercel 환경변수 등록과 배포 확인
+6. 상단 메뉴의 스킬과 연락처 사이에 방명록 항목 추가, 좁은 휴대폰에서는 메뉴 글자와 간격을 줄임

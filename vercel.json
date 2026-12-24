@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": null,
+  "buildCommand": "node portfolio/build.mjs",
   "outputDirectory": "portfolio",
   "redirects": [
     { "source": "/", "destination": "/portfolio.html", "permanent": false }

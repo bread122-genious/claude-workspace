@@ -1,6 +1,7 @@
 # 비밀 정보 (절대 올리지 않음)
 .env
 .env.*
+.env.local
 *.key
 *.pem
 *.pfx
@@ -12,6 +13,9 @@ id_ed25519*
 # 개인 문서와 업무 자료
 docs/
 클로드분류/
+
+# 빌드할 때 자동으로 만들어지는 파일
+portfolio/config.js
 
 # 백업 파일
 *.bak
