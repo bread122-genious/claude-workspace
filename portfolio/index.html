@@ -7,15 +7,27 @@
 <meta name="description" content="회계·세무 담당 김선혁의 포트폴리오">
 <style>
   :root {
-    --paper: #10171d;
-    --ink: #e8edf0;
-    --muted: #a2b0ba;
-    --line: #2f3c46;
-    --accent: #ff8a7e;   /* 장부의 붉은 잉크: 강조색을 바꾸려면 여기만 고치세요 */
+    --paper: #f7f9fa;
+    --ink: #16232e;
+    --muted: #55646f;
+    --line: #cbd5db;
+    --accent: #b3261e;   /* 장부의 붉은 잉크: 라이트모드 강조색 */
     --gap: clamp(3.5rem, 9vw, 7rem);
+    color-scheme: light;
+  }
+  /* 다크모드 색상 (화면에만 적용, 인쇄는 항상 밝은 색) */
+  @media screen {
+    :root[data-theme="dark"] {
+      --paper: #10171d;
+      --ink: #e8edf0;
+      --muted: #a2b0ba;
+      --line: #2f3c46;
+      --accent: #ff8a7e;
+      color-scheme: dark;
+    }
   }
   * { box-sizing: border-box; margin: 0; }
-  html { scroll-behavior: smooth; color-scheme: dark; }
+  html { scroll-behavior: smooth; }
   body {
     background: var(--paper);
     color: var(--ink);
@@ -29,8 +41,11 @@
   .wrap { width: min(100% - 2.5rem, 66rem); margin-inline: auto; }
 
   /* 상단 메뉴 */
-  nav { display: flex; justify-content: flex-end; gap: 1.5rem; padding-block: 1.25rem; font-size: .9375rem; }
+  nav { display: flex; justify-content: flex-end; align-items: center; gap: 1.5rem; padding-block: 1.25rem; font-size: .9375rem; }
   nav a { text-decoration: none; padding-block: .5rem; }
+  .theme { padding: .375rem .875rem; border: 1px solid var(--muted); border-radius: 3px; background: none; color: inherit; font: inherit; line-height: 1.6; white-space: nowrap; cursor: pointer; }
+  .theme:hover { border-color: var(--accent); color: var(--accent); }
+  .theme:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
   /* 첫 화면 */
   header { padding-block: clamp(3rem, 10vw, 7rem) var(--gap); }
@@ -66,8 +81,12 @@
     .ledger > li { grid-template-columns: 1fr; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  @media print { :root { --paper: #fff; --ink: #16232e; --muted: #55646f; --line: #cbd5db; --accent: #b3261e; color-scheme: light; } nav { display: none; } header { padding-block: 1rem 2rem; } section { padding-bottom: 2rem; } }
+  @media print { :root { --paper: #fff; } nav { display: none; } header { padding-block: 1rem 2rem; } section { padding-bottom: 2rem; } }
 </style>
+<script>
+  /* 저장해 둔 모드를 화면이 그려지기 전에 적용 */
+  try { if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (e) {}
+</script>
 </head>
 <body>
 <div class="wrap">
@@ -75,6 +94,7 @@
     <a href="#about">소개</a>
     <a href="#career">경력</a>
     <a href="#contact">연락처</a>
+    <button class="theme" type="button" hidden>다크모드</button>
   </nav>
 
   <header>
@@ -146,5 +166,20 @@
     </section>
   </main>
 </div>
+<script>
+  /* 라이트/다크 전환 버튼: 버튼에는 누르면 바뀔 모드가 표시됩니다 */
+  (() => {
+    const root = document.documentElement, button = document.querySelector(".theme");
+    const label = () => { button.textContent = root.dataset.theme === "dark" ? "라이트모드" : "다크모드"; };
+    button.addEventListener("click", () => {
+      const next = root.dataset.theme === "dark" ? "light" : "dark";
+      root.dataset.theme = next;
+      label();
+      try { localStorage.setItem("theme", next); } catch (e) {}
+    });
+    label();
+    button.hidden = false;
+  })();
+</script>
 </body>
 </html>
