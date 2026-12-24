@@ -27,7 +27,7 @@
 
 ### 직접 하실 일
 
-- [ ] 폴더 이름을 `claude-workspace` 로 바꾸기 (Claude Code 종료 후 탐색기에서)
+- [x] 폴더 이름을 `claude-workplace` 로 변경 완료 (2026-12-24)
 - [ ] SECURITY.md 4번에 회사 개인정보 보호책임자 연락처 적기
 
 ---

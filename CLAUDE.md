@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 > 이 파일은 Claude Code에게 주는 **지침서**입니다.
-> `~/claude-workspace/CLAUDE.md` 에 저장하면 Claude Code가 자동으로 읽습니다.
+> `~/claude-workplace/CLAUDE.md` 에 저장하면 Claude Code가 자동으로 읽습니다.
 > 빈칸(`[ ]`)은 직접 채워 넣으세요.
 
 ---
@@ -93,10 +93,10 @@
 
 ## 📁 내 작업 환경
 
-- **메인 폴더:** `~/claude-workspace`
-- **작업 기록:** `~/claude-workspace/tasks/todo.md`, `tasks/progress.md`
-- **환경변수:** `~/claude-workspace/.env` (절대 공유 금지)
-- **비상 매뉴얼:** `~/claude-workspace/SECURITY.md`
+- **메인 폴더:** `~/claude-workplace`
+- **작업 기록:** `~/claude-workplace/tasks/todo.md`, `tasks/progress.md`
+- **환경변수:** `~/claude-workplace/.env` (절대 공유 금지)
+- **비상 매뉴얼:** `~/claude-workplace/SECURITY.md`
 - **오라클 SSH 키:** `~/.ssh/oracle-server.key`
 - **오라클 서버 별칭:** `oracle-server` (SSH config 등록)
 
@@ -106,7 +106,7 @@
 
 내가 키 노출이 의심된다고 하면 즉시:
 
-1. `~/claude-workspace/SECURITY.md` 매뉴얼 순서 안내
+1. `~/claude-workplace/SECURITY.md` 매뉴얼 순서 안내
 2. 노출된 키가 무엇인지 확인 (OpenRouter? Oracle? WordPress?)
 3. 즉시 폐기 → 재발급 → 환경변수 교체 단계 안내
 4. 사용 이력 확인 방법 안내

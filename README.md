@@ -1,11 +1,11 @@
-# 🏠 claude-workspace
+# 🏠 claude-workplace
 
 Claude Code와 함께 일하는 개인 작업 폴더입니다.
 
 ## 📁 폴더 구조
 
 ```text
-claude-workspace/
+claude-workplace/
 │
 ├── 📘 안내와 규칙
 │   ├── README.md              지금 보고 있는 안내문
